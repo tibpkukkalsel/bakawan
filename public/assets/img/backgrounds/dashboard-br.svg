@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" width="480" height="380" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="brGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ae0ef" />
+      <stop offset="100%" stop-color="#148ca3" />
+    </linearGradient>
+    <linearGradient id="brGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bdf3fa" />
+      <stop offset="100%" stop-color="#38c6db" />
+    </linearGradient>
+    <linearGradient id="brGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22b5cb" />
+      <stop offset="100%" stop-color="#138a72" />
+    </linearGradient>
+  </defs>
+
+  <g transform="rotate(42 480 380)">
+    <rect x="200" y="330" width="310" height="60" rx="30" fill="url(#brGrad1)" opacity="0.82" />
+    <rect x="245" y="274" width="275" height="40" rx="20" fill="url(#brGrad2)" opacity="0.85" />
+    <rect x="305" y="236" width="225" height="24" rx="12" fill="url(#brGrad3)" opacity="0.78" />
+    <rect x="175" y="405" width="320" height="46" rx="23" fill="url(#brGrad2)" opacity="0.8" />
+
+    <!-- Garis aksen bersih -->
+    <line x1="230" y1="218" x2="475" y2="218" stroke="#3bc7db" stroke-width="2.5" stroke-linecap="round" opacity="0.65" />
+    <line x1="275" y1="204" x2="465" y2="204" stroke="#94e9f4" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+    <line x1="280" y1="360" x2="415" y2="360" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+  </g>
+
+  <!-- Aksen lingkaran bersih -->
+  <circle cx="385" cy="96" r="4.5" fill="#22b5cb" opacity="0.55" />
+  <circle cx="282" cy="178" r="3.5" fill="#7ce3f0" opacity="0.65" />
+  <circle cx="195" cy="336" r="7" stroke="#7ce3f0" stroke-width="2" opacity="0.6" />
+</svg>
