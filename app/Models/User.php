@@ -19,6 +19,7 @@ use Illuminate\Notifications\Notifiable;
     'password',
     'nip',
     'jabatan',
+    'foto_profil_path',
     'role',
     'pptk_id',
     'is_aktif',
@@ -88,6 +89,15 @@ class User extends Authenticatable
     public function activityLogs(): HasMany
     {
         return $this->hasMany(ActivityLog::class, 'user_id');
+    }
+
+    public function avatarUrl(): string
+    {
+        if ($this->foto_profil_path) {
+            return asset('storage/' . $this->foto_profil_path);
+        }
+
+        return asset('assets/img/avatars/1.png');
     }
 
     public function getPptkEfektifId(): ?int

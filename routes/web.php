@@ -13,6 +13,7 @@ use App\Http\Controllers\PajakController;
 use App\Http\Controllers\PengaturanInstansiController;
 use App\Http\Controllers\PersetujuanAnggaranController;
 use App\Http\Controllers\PptkSubKegiatanController;
+use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\ProgramController;
 use App\Http\Controllers\RekananController;
 use App\Http\Controllers\SpjController;
@@ -31,6 +32,8 @@ Route::middleware('guest')->group(function (): void {
 Route::middleware(['auth', 'active'])->group(function (): void {
     Route::post('/logout', [AuthenticatedSessionController::class, 'destroy'])->name('logout');
     Route::post('/tahun-anggaran/switch', TahunAnggaranSwitchController::class)->name('tahun-anggaran.switch');
+    Route::get('/profil', [ProfileController::class, 'edit'])->name('profile.edit');
+    Route::put('/profil', [ProfileController::class, 'update'])->name('profile.update');
 
     Route::middleware('role:admin')->group(function (): void {
         Route::resource('tahun-anggarans', TahunAnggaranController::class)->except(['show']);

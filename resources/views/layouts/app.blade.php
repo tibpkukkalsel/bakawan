@@ -541,18 +541,22 @@
                                 <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);"
                                     data-bs-toggle="dropdown">
                                     <div class="avatar avatar-online">
-                                        <img src="{{ asset('assets/img/avatars/1.png') }}" alt
-                                            class="w-px-40 h-auto rounded-circle" />
+                                        <img src="{{ $authUser?->avatarUrl() ?? asset('assets/img/avatars/1.png') }}"
+                                            alt="{{ $authUser?->name ?? 'Avatar' }}"
+                                            class="rounded-circle"
+                                            style="width: 40px; height: 40px; object-fit: cover;" />
                                     </div>
                                 </a>
                                 <ul class="dropdown-menu dropdown-menu-end">
                                     <li>
-                                        <a class="dropdown-item" href="javascript:void(0);">
+                                        <a class="dropdown-item" href="{{ route('profile.edit') }}">
                                             <div class="d-flex">
                                                 <div class="flex-shrink-0 me-3">
                                                     <div class="avatar avatar-online">
-                                                        <img src="{{ asset('assets/img/avatars/1.png') }}" alt
-                                                            class="w-px-40 h-auto rounded-circle" />
+                                                        <img src="{{ $authUser?->avatarUrl() ?? asset('assets/img/avatars/1.png') }}"
+                                                            alt="{{ $authUser?->name ?? 'Avatar' }}"
+                                                            class="rounded-circle"
+                                                            style="width: 40px; height: 40px; object-fit: cover;" />
                                                     </div>
                                                 </div>
                                                 <div class="flex-grow-1">
